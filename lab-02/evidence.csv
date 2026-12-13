@@ -1,0 +1,14 @@
+trace,present,path
+README,1,README.md
+LICENSE,1,LICENSE
+CONTRIBUTING,1,.github/CONTRIBUTING.md; docs/dev/contributing.rst
+CODE_OF_CONDUCT,1,.github/CODE_OF_CONDUCT.md
+SECURITY,1,.github/SECURITY.md; docs/community/vulnerabilities.rst
+CHANGELOG,1,HISTORY.md
+CI,1,.github/workflows/run-tests.yml; .github/workflows/lint.yml; .github/workflows/typecheck.yml; .github/workflows/codeql-analysis.yml
+TESTS,1,tests
+DOCS,1,docs; .readthedocs.yaml
+DEPENDABOT,1,.github/dependabot.yml
+ISSUE_PR_TEMPLATES,1,.github/ISSUE_TEMPLATE; .github/ISSUE_TEMPLATE.md
+CODEOWNERS,1,.github/CODEOWNERS
+LINTER_PRECOMMIT,1,.pre-commit-config.yaml; pyproject.toml; tox.ini
