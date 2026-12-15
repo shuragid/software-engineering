@@ -1,0 +1,17 @@
+requirement,test,expected,actual
+R1,T01,denied,denied
+R1,T02,accepted,accepted
+R2,T03,invalid-time,invalid-time
+R2,T04,"invalid-time,invalid-time","invalid-time,invalid-time"
+R2,T05,"accepted,accepted","accepted,accepted"
+R3,T06,"invalid-seats,invalid-seats","invalid-seats,invalid-seats"
+R3,T07,full,full
+R3,T08,accepted,accepted
+R4,T09,invalid-id,invalid-id
+R4,T10,duplicate-retry,duplicate-retry
+R4,T11,id-conflict,id-conflict
+R5,T12,atomic_ok&fast,atomic_ok&fast
+R6,T13,accepted->closed,accepted->closed
+R6,T14,accepted->closed,accepted->closed
+R6,T15,"accepted,accepted","accepted,accepted"
+R7,T16,4,4
